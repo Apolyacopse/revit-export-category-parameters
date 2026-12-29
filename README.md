@@ -1,0 +1,1 @@
+# revit-export-category-parameters
